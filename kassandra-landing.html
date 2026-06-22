@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KASSANDRA & CO — Torba Shopper Basic | Elegancja na każdą chwilę</title>
+<meta name="description" content="Torba shopper Basic KASSANDRA & CO — 7 kolorów, premium wykończenie, płatność przy odbiorze. Zamów teraz z darmową dostawą.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAFAF8;
+    --bg-soft:#F2ECE0;
+    --bg-soft-2:#EFE7D8;
+    --ink:#1A1A1A;
+    --ink-soft:#5b5650;
+    --ink-faint:#8a847a;
+    --accent:#C9A96E;
+    --accent-dark:#A98A52;
+    --accent-deep:#8C6F3E;
+    --line:#E5DDCC;
+    --white:#ffffff;
+    --radius-lg:18px;
+    --radius:12px;
+    --radius-sm:7px;
+    --shadow-soft:0 24px 60px -28px rgba(26,26,26,0.22);
+    --shadow-tiny:0 8px 20px -10px rgba(26,26,26,0.18);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  h1,h2,h3,h4{
+    font-family:'Playfair Display',serif;
+    margin:0;
+    color:var(--ink);
+    font-weight:600;
+    letter-spacing:0.2px;
+  }
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Inter',sans-serif;
+    font-size:12.5px;font-weight:700;
+    letter-spacing:2.5px;text-transform:uppercase;
+    color:var(--accent-deep);
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:'';width:18px;height:1px;background:var(--accent);}
+  section{padding:88px 0;}
+  @media (max-width:720px){ section{padding:56px 0;} }
+  .section-head{max-width:620px;margin-bottom:48px;}
+  .section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;}
+  .section-head p{color:var(--ink-soft);font-size:16px;margin-top:14px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    background:var(--ink);color:var(--white);
+    font-family:'Inter',sans-serif;font-weight:700;font-size:15px;
+    letter-spacing:0.4px;
+    padding:17px 30px;border-radius:var(--radius-sm);
+    border:none;cursor:pointer;
+    transition:transform .18s ease, background .18s ease, box-shadow .18s ease;
+    box-shadow:var(--shadow-tiny);
+    text-transform:uppercase;
+  }
+  .btn:hover{background:#000;transform:translateY(-2px);}
+  .btn-lg{padding:20px 36px;font-size:16px;width:100%;}
+  .btn-ghost{
+    background:transparent;border:1.5px solid var(--ink);color:var(--ink);
+    box-shadow:none;
+  }
+  .btn-ghost:hover{background:var(--ink);color:#fff;}
+
+  /* ===== HEADER ===== */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(250,250,248,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 24px;max-width:var(--maxw);margin:0 auto;
+  }
+  .logo{
+    font-family:'Playfair Display',serif;font-weight:700;
+    font-size:21px;letter-spacing:0.5px;
+  }
+  .logo span{color:var(--accent-deep);}
+  .nav-links{display:flex;gap:34px;align-items:center;}
+  .nav-links a{
+    font-size:14.5px;font-weight:600;color:var(--ink-soft);
+    transition:color .15s ease;
+  }
+  .nav-links a:hover{color:var(--ink);}
+  .nav-cta{
+    background:var(--ink);color:#fff;padding:12px 22px;border-radius:var(--radius-sm);
+    font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.4px;
+    box-shadow:var(--shadow-tiny);
+  }
+  .nav-cta:hover{background:#000;}
+  .burger{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;}
+  @media (max-width:860px){
+    .nav-links{
+      position:fixed;top:64px;left:0;right:0;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:flex-start;gap:0;
+      padding:8px 24px 18px;
+      transform:translateY(-12px);opacity:0;pointer-events:none;
+      transition:all .2s ease;
+    }
+    .nav-links.open{transform:translateY(0);opacity:1;pointer-events:auto;}
+    .nav-links a{padding:12px 0;width:100%;border-bottom:1px solid var(--line);}
+    .nav-links .nav-cta{margin-top:12px;text-align:center;}
+    .burger{display:block;}
+  }
+
+  /* ===== HERO ===== */
+  .hero{padding:48px 0 76px;}
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:start;
+  }
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr;gap:36px;} }
+
+  .gallery{position:relative;}
+  .gallery-frame{
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    border:1px solid var(--line);
+    aspect-ratio:1/1;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;position:relative;
+    box-shadow:var(--shadow-soft);
+  }
+  .gallery-frame img{
+    width:100%;height:100%;object-fit:cover;
+    animation:fadeIn .35s ease;
+  }
+  @keyframes fadeIn{from{opacity:0;transform:scale(1.02);}to{opacity:1;transform:scale(1);}}
+  .gallery-badge{
+    position:absolute;top:18px;left:18px;
+    background:var(--ink);color:#fff;
+    font-size:11.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+    padding:7px 13px;border-radius:30px;
+  }
+  .swatches{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap;}
+  .swatch{
+    background:none;border:none;cursor:pointer;
+    display:flex;flex-direction:column;align-items:center;gap:7px;
+    padding:0;
+  }
+  .swatch-dot{
+    width:38px;height:38px;border-radius:50%;
+    border:2px solid var(--white);
+    box-shadow:0 0 0 1.5px var(--line);
+    transition:box-shadow .15s ease, transform .15s ease;
+  }
+  .swatch.active .swatch-dot{
+    box-shadow:0 0 0 2.5px var(--accent);
+    transform:scale(1.08);
+  }
+  .swatch:hover .swatch-dot{transform:scale(1.06);}
+  .swatch-label{font-size:11.5px;color:var(--ink-soft);font-weight:600;}
+  .swatch.active .swatch-label{color:var(--ink);}
+
+  .hero-content{padding-top:6px;}
+  .hero-content h1{font-size:clamp(32px,4.6vw,46px);line-height:1.1;margin-bottom:18px;}
+  .hero-desc{color:var(--ink-soft);font-size:16.5px;max-width:480px;margin-bottom:24px;}
+  .rating-row{
+    display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+    margin-bottom:26px;font-size:14.5px;color:var(--ink-soft);font-weight:600;
+  }
+  .stars{color:var(--accent-dark);font-size:16px;letter-spacing:1px;}
+  .dot-sep{width:4px;height:4px;border-radius:50%;background:var(--ink-faint);}
+
+  .price-row{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;}
+  .price-old{font-size:19px;color:var(--ink-faint);text-decoration:line-through;}
+  .price-new{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--ink);}
+  .price-tag{
+    background:var(--accent);color:#fff;font-size:12.5px;font-weight:800;
+    padding:5px 10px;border-radius:5px;letter-spacing:0.5px;
+  }
+  .price-note{font-size:13.5px;color:var(--ink-soft);margin-bottom:26px;}
+
+  .trust-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:30px;
+  }
+  @media (max-width:520px){ .trust-row{grid-template-columns:repeat(2,1fr);} }
+  .trust-item{
+    background:var(--bg-soft);border-radius:var(--radius-sm);
+    padding:14px 10px;text-align:center;font-size:12.5px;font-weight:600;
+    color:var(--ink-soft);
+  }
+  .trust-item b{display:block;font-size:18px;margin-bottom:4px;}
+
+  /* ===== HIGHLIGHTS ===== */
+  .highlights-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:26px;
+  }
+  @media (max-width:760px){ .highlights-grid{grid-template-columns:1fr;} }
+  .h-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .h-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-soft);}
+  .h-media{aspect-ratio:16/10;overflow:hidden;background:var(--bg-soft);position:relative;}
+  .h-media img{width:100%;height:100%;object-fit:cover;}
+  .h-media.zoom-lock img{object-position:50% 28%;transform:scale(1.9);}
+  .h-media.zoom-strap img{object-position:80% 50%;transform:scale(1.5);}
+  .h-media.icon-block{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--bg-soft),var(--bg-soft-2));}
+  .icon-row{display:flex;gap:18px;font-size:34px;}
+  .swatch-collage{display:flex;gap:0;height:100%;width:100%;}
+  .swatch-collage span{flex:1;}
+  .h-body{padding:22px 24px 26px;}
+  .h-body h3{font-size:18.5px;line-height:1.3;margin-bottom:8px;}
+  .h-body p{font-size:14.5px;color:var(--ink-soft);margin:0;}
+
+  /* ===== DETAILS ===== */
+  .details-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;
+  }
+  @media (max-width:860px){ .details-grid{grid-template-columns:1fr;gap:30px;} }
+  .details-media{
+    border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);
+    aspect-ratio:4/5;background:var(--white);box-shadow:var(--shadow-soft);
+  }
+  .details-media img{width:100%;height:100%;object-fit:cover;}
+  .spec-list{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:18px;}
+  .spec-list li{
+    display:grid;grid-template-columns:160px 1fr;gap:16px;
+    padding-bottom:18px;border-bottom:1px solid var(--line);
+    font-size:15px;
+  }
+  .spec-list li:last-child{border-bottom:none;padding-bottom:0;}
+  .spec-list b{color:var(--ink-soft);font-weight:600;}
+  .spec-list span{color:var(--ink);font-weight:500;}
+
+  /* ===== COMPARISON ===== */
+  .compare-table{
+    width:100%;border-collapse:collapse;background:var(--white);
+    border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);
+    box-shadow:var(--shadow-soft);
+  }
+  .compare-table th,.compare-table td{
+    padding:18px 20px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--line);
+  }
+  .compare-table thead th{
+    background:var(--ink);color:#fff;font-family:'Playfair Display',serif;font-weight:600;font-size:16px;
+  }
+  .compare-table thead th:first-child{background:var(--ink);}
+  .compare-table tbody tr:last-child td{border-bottom:none;}
+  .compare-table tbody tr:nth-child(odd){background:var(--bg-soft);}
+  .check-yes{color:var(--accent-deep);font-weight:800;}
+  .check-no{color:var(--ink-faint);}
+  .compare-table td:first-child{font-weight:600;}
+  @media (max-width:680px){
+    .compare-table{display:block;overflow-x:auto;white-space:nowrap;}
+  }
+
+  /* ===== REVIEWS ===== */
+  .reviews-head{display:flex;align-items:center;gap:16px;margin-bottom:40px;flex-wrap:wrap;}
+  .reviews-score{font-family:'Playfair Display',serif;font-size:40px;font-weight:700;}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:900px){ .reviews-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:600px){ .reviews-grid{grid-template-columns:1fr;} }
+  .review-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;
+  }
+  .review-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+  .review-name{font-weight:700;font-size:15px;}
+  .review-city{font-size:12.5px;color:var(--ink-faint);margin-top:2px;}
+  .review-stars{color:var(--accent-dark);font-size:14px;}
+  .review-text{font-size:14.5px;color:var(--ink-soft);margin-top:8px;}
+
+  /* ===== ORDER FORM ===== */
+  .order-section{background:var(--bg-soft);}
+  .order-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:48px;align-items:flex-start;}
+  @media (max-width:860px){ .order-grid{grid-template-columns:1fr;gap:30px;} }
+  .order-preview{
+    background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--line);
+    padding:24px;text-align:center;box-shadow:var(--shadow-soft);
+    position:sticky;top:96px;
+  }
+  @media (max-width:860px){ .order-preview{position:static;} }
+  .order-preview img{
+    border-radius:var(--radius);aspect-ratio:1/1;object-fit:cover;margin-bottom:16px;
+  }
+  .order-preview .price-new{font-size:30px;}
+  .countdown{
+    background:var(--ink);color:#fff;border-radius:var(--radius-sm);
+    padding:14px;margin-top:16px;font-size:13.5px;
+  }
+  .countdown b{display:block;font-family:'Playfair Display',serif;font-size:22px;letter-spacing:2px;margin-top:6px;}
+  .order-form{
+    background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--line);
+    padding:36px;box-shadow:var(--shadow-soft);
+  }
+  .order-form h3{font-size:24px;margin-bottom:6px;}
+  .order-form > p{color:var(--ink-soft);font-size:14.5px;margin-bottom:26px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  @media (max-width:520px){ .form-row{grid-template-columns:1fr;} }
+  .field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;}
+  .field label{font-size:13px;font-weight:700;color:var(--ink-soft);}
+  .field label .req{color:var(--accent-deep);}
+  .field input,.field select,.field textarea{
+    border:1.5px solid var(--line);border-radius:var(--radius-sm);
+    padding:13px 14px;font-size:15px;font-family:'Inter',sans-serif;
+    background:var(--bg);color:var(--ink);
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none;border-color:var(--accent);background:#fff;
+  }
+  .field textarea{resize:vertical;min-height:80px;}
+  .form-trust{
+    display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;
+    font-size:12.5px;color:var(--ink-soft);font-weight:600;
+  }
+  .form-success{
+    display:none;text-align:center;padding:30px 10px;
+  }
+  .form-success.show{display:block;}
+  .form-success .check{
+    width:54px;height:54px;border-radius:50%;background:var(--accent);
+    color:#fff;display:flex;align-items:center;justify-content:center;
+    font-size:26px;margin:0 auto 16px;
+  }
+
+  /* ===== FAQ ===== */
+  .faq-list{max-width:760px;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:22px 0;font-family:'Playfair Display',serif;font-size:18px;font-weight:600;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--ink);
+  }
+  .faq-q .plus{font-size:22px;color:var(--accent-deep);transition:transform .2s ease;flex-shrink:0;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .25s ease;
+    color:var(--ink-soft);font-size:15px;
+  }
+  .faq-a-inner{padding-bottom:22px;max-width:640px;}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--ink);color:#cfc8ba;padding:54px 0 30px;}
+  .footer-grid{
+    display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
+    padding-bottom:30px;border-bottom:1px solid #3a3833;
+  }
+  .footer-logo{font-family:'Playfair Display',serif;font-size:22px;color:#fff;font-weight:700;}
+  .footer-contact{display:flex;gap:30px;flex-wrap:wrap;font-size:14px;}
+  .footer-links{display:flex;gap:26px;margin-top:24px;flex-wrap:wrap;font-size:13.5px;}
+  .footer-links a:hover{color:#fff;}
+  .footer-bottom{margin-top:22px;font-size:12.5px;color:#8a857c;}
+
+  /* ===== SOCIAL PROOF POPUP ===== */
+  .proof-toast{
+    position:fixed;left:18px;bottom:18px;z-index:80;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow-soft);
+    padding:14px 16px;display:flex;align-items:center;gap:12px;
+    max-width:300px;
+    transform:translateY(120%);opacity:0;
+    transition:transform .4s ease, opacity .4s ease;
+  }
+  .proof-toast.show{transform:translateY(0);opacity:1;}
+  .proof-dot{width:34px;height:34px;border-radius:50%;flex-shrink:0;}
+  .proof-text{font-size:12.5px;color:var(--ink-soft);line-height:1.4;}
+  .proof-text b{color:var(--ink);}
+  @media (max-width:520px){ .proof-toast{left:12px;right:12px;bottom:12px;max-width:none;} }
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease, transform .55s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="logo">KASSANDRA <span>&amp; CO</span></div>
+    <div class="nav-links" id="navLinks">
+      <a href="#funkcje">Funkcje</a>
+      <a href="#kolory">Kolory</a>
+      <a href="#opinie">Opinie</a>
+      <a href="#zamowienie">Zamów</a>
+      <a href="#zamowienie" class="nav-cta">Zamów teraz →</a>
+    </div>
+    <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="kolory">
+  <div class="wrap hero-grid">
+
+    <div class="gallery">
+      <div class="gallery-frame">
+        <span class="gallery-badge">Bestseller</span>
+        <img id="mainImage" src="bag-bialy.webp" alt="Torba shopper KASSANDRA & CO w kolorze białym">
+      </div>
+      <div class="swatches" id="swatchRow">
+        <button class="swatch active" data-img="bag-bialy.webp" data-color="Biały" data-hex="#F0EDE6" onclick="selectColor(this)" aria-label="Kolor biały">
+          <span class="swatch-dot" style="background:#F0EDE6"></span><span class="swatch-label">Biały</span>
+        </button>
+        <button class="swatch" data-img="bag-czarny.webp" data-color="Czarny" data-hex="#1B1B1B" onclick="selectColor(this)" aria-label="Kolor czarny">
+          <span class="swatch-dot" style="background:#1B1B1B"></span><span class="swatch-label">Czarny</span>
+        </button>
+        <button class="swatch" data-img="bag-camel.webp" data-color="Camel" data-hex="#C9A678" onclick="selectColor(this)" aria-label="Kolor camel">
+          <span class="swatch-dot" style="background:#C9A678"></span><span class="swatch-label">Camel</span>
+        </button>
+        <button class="swatch" data-img="bag-blekitny.webp" data-color="Błękitny" data-hex="#AFC9D6" onclick="selectColor(this)" aria-label="Kolor błękitny">
+          <span class="swatch-dot" style="background:#AFC9D6"></span><span class="swatch-label">Błękitny</span>
+        </button>
+        <button class="swatch" data-img="bag-roz.webp" data-color="Pudrowy róż" data-hex="#E8C4C9" onclick="selectColor(this)" aria-label="Kolor pudrowy róż">
+          <span class="swatch-dot" style="background:#E8C4C9"></span><span class="swatch-label">Róż</span>
+        </button>
+        <button class="swatch" data-img="bag-seledynowy.webp" data-color="Seledynowy" data-hex="#B9CBAE" onclick="selectColor(this)" aria-label="Kolor seledynowy">
+          <span class="swatch-dot" style="background:#B9CBAE"></span><span class="swatch-label">Seledyn</span>
+        </button>
+        <button class="swatch" data-img="bag-zolty.webp" data-color="Żółty" data-hex="#E8D27A" onclick="selectColor(this)" aria-label="Kolor żółty">
+          <span class="swatch-dot" style="background:#E8D27A"></span><span class="swatch-label">Żółty</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <div class="eyebrow">Kolekcja Basic</div>
+      <h1>Torba Shopper Basic<br>— Duża Pojemność</h1>
+      <p class="hero-desc">Elegancka, praktyczna i ponadczasowa. Pojemny krój oraz delikatne metalowe detale tworzą idealną torbę do nowoczesnego stylu życia — od biura po weekendowe wyjścia.</p>
+
+      <div class="rating-row">
+        <span class="stars">★★★★★</span>
+        <span>4,8/5 · 564 opinie</span>
+        <span class="dot-sep"></span>
+        <span>1430 sprzedanych egzemplarzy</span>
+      </div>
+
+      <div class="price-row">
+        <span class="price-old">79 €</span>
+        <span class="price-new">40 €</span>
+        <span class="price-tag">-49%</span>
+      </div>
+      <div class="price-note">Cena zawiera podatek · Darmowa dostawa na terenie całego kraju</div>
+
+      <a href="#zamowienie" class="btn btn-lg">Zamów teraz — płatność przy odbiorze</a>
+
+      <div class="trust-row">
+        <div class="trust-item"><b>🚚</b>Darmowa dostawa</div>
+        <div class="trust-item"><b>💶</b>Płatność przy odbiorze</div>
+        <div class="trust-item"><b>↩️</b>Zwrot w 7 dni</div>
+        <div class="trust-item"><b>✓</b>Produkt oryginalny</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="funkcje">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Zalety</div>
+      <h2>Dlaczego pokochasz tę torbę</h2>
+      <p>Sześć powodów, dla których KASSANDRA & CO stanie się Twoją torbą na każdy dzień.</p>
+    </div>
+
+    <div class="highlights-grid">
+
+      <div class="h-card reveal">
+        <div class="h-media swatch-collage">
+          <span style="background:#F0EDE6"></span>
+          <span style="background:#1B1B1B"></span>
+          <span style="background:#C9A678"></span>
+          <span style="background:#AFC9D6"></span>
+          <span style="background:#E8C4C9"></span>
+          <span style="background:#B9CBAE"></span>
+          <span style="background:#E8D27A"></span>
+        </div>
+        <div class="h-body">
+          <h3>7 modnych kolorów</h3>
+          <p>Dopasuj torbę do każdej stylizacji — od klasycznej czerni do pastelowych odcieni sezonu.</p>
+        </div>
+      </div>
+
+      <div class="h-card reveal">
+        <div class="h-media zoom-lock"><img src="bag-czarny.webp" alt="Metalowe zapięcie torby KASSANDRA & CO"></div>
+        <div class="h-body">
+          <h3>Metalowe zapięcie</h3>
+          <p>Elegancki, satynowo-złoty detal, który podkreśla charakter torby i dodaje jej szyku.</p>
+        </div>
+      </div>
+
+      <div class="h-card reveal">
+        <div class="h-media zoom-strap"><img src="bag-bialy-tyl.webp" alt="Odpinany pasek torby do noszenia crossbody"></div>
+        <div class="h-body">
+          <h3>2 sposoby noszenia</h3>
+          <p>Na ramieniu z krótszymi uchwytami lub crossbody z odpinanym, regulowanym paskiem.</p>
+        </div>
+      </div>
+
+      <div class="h-card reveal">
+        <div class="h-media"><img src="bag-bialy-kat.webp" alt="Strukturalna konstrukcja torby z wysokiej jakości materiału"></div>
+        <div class="h-body">
+          <h3>Wysokiej jakości materiał</h3>
+          <p>Stabilna, strukturalna konstrukcja, która świetnie utrzymuje kształt przez lata użytkowania.</p>
+        </div>
+      </div>
+
+      <div class="h-card reveal">
+        <div class="h-media"><img src="bag-bialy-wnetrze.webp" alt="Wnętrze torby z przegrodami na laptopa i dokumenty"></div>
+        <div class="h-body">
+          <h3>Pojemne wnętrze</h3>
+          <p>Zmieścisz laptopa, dokumenty i wszystkie codzienne akcesoria bez kompromisów.</p>
+        </div>
+      </div>
+
+      <div class="h-card reveal">
+        <div class="h-media icon-block">
+          <div class="icon-row">🎓 💼 ✈️ ☕</div>
+        </div>
+        <div class="h-body">
+          <h3>Wszechstronne zastosowanie</h3>
+          <p>Na uczelnię, do pracy, na zakupy czy w podróż — jedna torba do wszystkiego.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ DETAILS ============ -->
+<section style="background:var(--bg-soft);">
+  <div class="wrap details-grid">
+    <div class="details-media reveal">
+      <img src="bag-czarny.webp" alt="Szczegóły torby KASSANDRA & CO w kolorze czarnym">
+    </div>
+    <div class="reveal">
+      <div class="eyebrow">Detale</div>
+      <h2 style="font-size:clamp(26px,3.6vw,36px);">Każdy detal dopracowany<br>w najmniejszym szczególe</h2>
+      <ul class="spec-list">
+        <li><b>Materiał</b><span>Wysokiej jakości poliester</span></li>
+        <li><b>Wymiary</b><span>48 × 28 × 11 cm (wys. × szer. × gł.)</span></li>
+        <li><b>Okucia</b><span>Metalowe zapięcie</span></li>
+        <li><b>Wnętrze</b><span>Główna komora zapinana na zamek + kieszeń wewnętrzna na zamek</span></li>
+        <li><b>Pasek</b><span>Odpinany i regulowany, do noszenia crossbody</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARISON ============ -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Porównanie</div>
+      <h2>Dlaczego warto wybrać KASSANDRA & CO</h2>
+      <p>Zobacz, czym nasza torba wyróżnia się na tle zwykłych modeli w podobnej cenie.</p>
+    </div>
+    <div style="overflow-x:auto;" class="reveal">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Cecha</th><th>KASSANDRA &amp; CO</th><th>Zwykła torba</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>7 kolorów do wyboru</td><td class="check-yes">✓ Tak</td><td class="check-no">✗ 1–2 kolory</td></tr>
+          <tr><td>Metalowe, premium zapięcie</td><td class="check-yes">✓ Tak</td><td class="check-no">✗ Plastikowe okucia</td></tr>
+          <tr><td>Pojemność na laptopa i dokumenty</td><td class="check-yes">✓ Tak</td><td class="check-no">✗ Ograniczona</td></tr>
+          <tr><td>2 sposoby noszenia</td><td class="check-yes">✓ Ramię / crossbody</td><td class="check-no">✗ Tylko 1 sposób</td></tr>
+          <tr><td>Materiał wysokiej jakości</td><td class="check-yes">✓ Trwały na lata</td><td class="check-no">✗ Szybko się niszczy</td></tr>
+          <tr><td>Wszechstronne zastosowanie</td><td class="check-yes">✓ Praca, podróż, uczelnia</td><td class="check-no">✗ Ograniczone</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="opinie" style="background:var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-bottom:24px;">
+      <div class="eyebrow">Opinie klientek</div>
+      <h2>Co mówią nasze klientki</h2>
+    </div>
+    <div class="reviews-head reveal">
+      <span class="reviews-score">4,8/5</span>
+      <div>
+        <div class="stars" style="font-size:18px;">★★★★★</div>
+        <div style="font-size:13.5px;color:var(--ink-soft);">na podstawie 564 opinii</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Aleksandra Nowak</div><div class="review-city">Warszawa</div></div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <p class="review-text">Torba jest piękna i bardzo solidna. Kupiłam wersję w pudrowym różu na lato — wszyscy mnie o nią pytają!</p>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Katarzyna Wójcik</div><div class="review-city">Kraków</div></div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <p class="review-text">Mieści laptopa 13" bez problemu, a do tego wygląda bardzo elegancko. Idealna do pracy i na codzień.</p>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Marta Lewandowska</div><div class="review-city">Wrocław</div></div>
+          <div class="review-stars">★★★★☆</div>
+        </div>
+        <p class="review-text">Kolor camel jest dokładnie taki jak na zdjęciach. Materiał czuć, że jest dobrej jakości, naprawdę zadowolona.</p>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Joanna Kamińska</div><div class="review-city">Gdańsk</div></div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <p class="review-text">Zamówienie za pobraniem przebiegło bez najmniejszego problemu, kurier zadzwonił wcześniej. Torba dotarła w 3 dni.</p>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Natalia Zielińska</div><div class="review-city">Poznań</div></div>
+          <div class="review-stars">★★★★★</div>
+        </div>
+        <p class="review-text">Seledynowy kolor jest przepiękny i bardzo uniwersalny. Pasuje praktycznie do wszystkiego co mam w szafie.</p>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-top">
+          <div><div class="review-name">Agnieszka Szymańska</div><div class="review-city">Łódź</div></div>
+          <div class="review-stars">★★★★☆</div>
+        </div>
+        <p class="review-text">Duża, pojemna torba — zabieram do niej naprawdę dużo rzeczy. Pasek mógłby być odrobinę szerszy, ale ogólnie super.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORDER FORM ============ -->
+<section class="order-section" id="zamowienie">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Zamówienie COD</div>
+      <h2>Zamów teraz — płacisz po otrzymaniu</h2>
+      <p>Wypełnij formularz, a nasz konsultant zadzwoni, aby potwierdzić zamówienie. Płatność realizujesz dopiero przy odbiorze paczki.</p>
+    </div>
+
+    <div class="order-grid">
+      <div class="order-preview reveal">
+        <img id="previewImage" src="bag-bialy.webp" alt="Wybrana torba KASSANDRA & CO">
+        <div class="price-row" style="justify-content:center;">
+          <span class="price-old">79 €</span>
+          <span class="price-new">40 €</span>
+        </div>
+        <div style="font-size:13px;color:var(--ink-soft);">Darmowa dostawa · Płatność przy odbiorze</div>
+        <div class="countdown">
+          Oferta -25% kończy się za:
+          <b id="countdownTimer">01:59:59</b>
+        </div>
+      </div>
+
+      <div class="order-form reveal">
+        <div id="formDefault">
+          <h3>Dane do zamówienia</h3>
+          <p>Wszystkie pola oznaczone <span style="color:var(--accent-deep);">*</span> są wymagane.</p>
+          <form id="orderForm">
+            <div class="form-row">
+              <div class="field">
+                <label>Imię i nazwisko <span class="req">*</span></label>
+                <input type="text" name="fullname" required placeholder="np. Anna Kowalska">
+              </div>
+              <div class="field">
+                <label>Numer telefonu <span class="req">*</span></label>
+                <input type="tel" name="phone" required placeholder="np. 600 123 456">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label>Kolor <span class="req">*</span></label>
+                <select name="color" id="colorSelect" required onchange="syncFromDropdown(this)">
+                  <option value="Biały">Biały</option>
+                  <option value="Czarny">Czarny</option>
+                  <option value="Camel">Camel</option>
+                  <option value="Błękitny">Błękitny</option>
+                  <option value="Pudrowy róż">Pudrowy róż</option>
+                  <option value="Seledynowy">Seledynowy</option>
+                  <option value="Żółty">Żółty</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Ilość</label>
+                <select name="quantity">
+                  <option value="1">1 szt.</option>
+                  <option value="2">2 szt.</option>
+                  <option value="3">3 szt.</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Miasto / Województwo <span class="req">*</span></label>
+              <input type="text" name="city" required placeholder="np. Warszawa, mazowieckie">
+            </div>
+
+            <div class="field">
+              <label>Adres dostawy <span class="req">*</span></label>
+              <input type="text" name="address" required placeholder="Ulica, numer domu/mieszkania, kod pocztowy">
+            </div>
+
+            <div class="field">
+              <label>Uwagi do zamówienia</label>
+              <textarea name="notes" placeholder="np. preferowana godzina dostawy"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-lg">Zamów teraz — darmowa dostawa</button>
+
+            <div class="form-trust">
+              <span>🔒 Dane bezpieczne</span>
+              <span>📞 Potwierdzenie telefoniczne</span>
+              <span>✓ Bez karty bankowej</span>
+            </div>
+          </form>
+        </div>
+
+        <div id="formSuccess" class="form-success">
+          <div class="check">✓</div>
+          <h3>Dziękujemy za zamówienie!</h3>
+          <p style="color:var(--ink-soft);">Nasz konsultant skontaktuje się z Tobą telefonicznie w ciągu 24 godzin, aby potwierdzić szczegóły dostawy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Pytania i odpowiedzi</div>
+      <h2>Najczęściej zadawane pytania</h2>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Czy torba jest trwała? Z jakiego materiału jest wykonana? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Torba wykonana jest z wysokiej jakości poliestru o strukturalnej konstrukcji, która dobrze utrzymuje kształt i jest odporna na codzienne użytkowanie.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Jak długo trwa dostawa? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Standardowo dostawa zajmuje od 2 do 5 dni roboczych, w zależności od lokalizacji. Po złożeniu zamówienia skontaktujemy się telefonicznie w celu potwierdzenia szczegółów.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Czy mogę zmienić kolor po złożeniu zamówienia? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Tak, jeśli zamówienie nie zostało jeszcze wysłane. Wystarczy zgłosić zmianę podczas rozmowy telefonicznej potwierdzającej zamówienie.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Jaka jest polityka zwrotów? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Masz 7 dni od otrzymania przesyłki na zwrot lub wymianę, jeśli produkt nie spełnia Twoich oczekiwań — pod warunkiem, że nie był używany.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Czy płatność przy odbiorze (COD) jest bezpieczna? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Tak. Płacisz dopiero w momencie odbioru przesyłki od kuriera — nie wymagamy żadnej przedpłaty ani danych karty bankowej.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Czy torba zmieści laptopa 13 cali? <span class="plus">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Tak, wnętrze torby ma wystarczająco miejsca, aby swobodnie zmieścić laptopa 13 cali wraz z dokumentami i akcesoriami.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-logo">KASSANDRA & CO</div>
+      <div class="footer-contact">
+        <span>📞 +48 22 100 20 30</span>
+        <span>✉️ kontakt@kassandraco.pl</span>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#">Polityka prywatności</a>
+      <a href="#">Zwroty i wymiana</a>
+      <a href="#">Regulamin</a>
+    </div>
+    <div class="footer-bottom">© 2026 KASSANDRA &amp; CO. Wszelkie prawa zastrzeżone.</div>
+  </div>
+</footer>
+
+<!-- ============ SOCIAL PROOF TOAST ============ -->
+<div class="proof-toast" id="proofToast">
+  <span class="proof-dot" id="proofDot"></span>
+  <span class="proof-text" id="proofText"></span>
+</div>
+
+<script>
+  // ---------- TODO: wklej tutaj adres webhooka / e-mail do obsługi formularza ----------
+  const FORM_ENDPOINT = ""; // np. "https://hook.eu1.make.com/xxxxxxx"
+
+  // ---------- Mobile nav ----------
+  const burgerBtn = document.getElementById('burgerBtn');
+  const navLinks = document.getElementById('navLinks');
+  burgerBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // ---------- Color gallery sync ----------
+  const mainImage = document.getElementById('mainImage');
+  const previewImage = document.getElementById('previewImage');
+  const colorSelect = document.getElementById('colorSelect');
+
+  function setColor(img, colorName){
+    mainImage.src = img;
+    mainImage.alt = "Torba shopper KASSANDRA & CO w kolorze " + colorName.toLowerCase();
+    previewImage.src = img;
+    previewImage.alt = mainImage.alt;
+    colorSelect.value = colorName;
+  }
+
+  function selectColor(btn){
+    document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+    btn.classList.add('active');
+    setColor(btn.dataset.img, btn.dataset.color);
+  }
+
+  function syncFromDropdown(sel){
+    const btn = document.querySelector('.swatch[data-color="' + sel.value + '"]');
+    if(btn){
+      document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+      btn.classList.add('active');
+      setColor(btn.dataset.img, btn.dataset.color);
+    }
+  }
+
+  // ---------- Countdown timer ----------
+  let remaining = 60*60 + 59*60 + 59; // 01:59:59 start, loops
+  function formatTime(s){
+    const h = String(Math.floor(s/3600)).padStart(2,'0');
+    const m = String(Math.floor((s%3600)/60)).padStart(2,'0');
+    const sec = String(s%60).padStart(2,'0');
+    return h+':'+m+':'+sec;
+  }
+  const countdownEl = document.getElementById('countdownTimer');
+  setInterval(() => {
+    remaining--;
+    if(remaining < 0) remaining = 60*60 + 59*60 + 59;
+    countdownEl.textContent = formatTime(remaining);
+  }, 1000);
+
+  // ---------- FAQ accordion ----------
+  function toggleFaq(btn){
+    const item = btn.parentElement;
+    const answer = item.querySelector('.faq-a');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  }
+
+  // ---------- Order form submit ----------
+  const orderForm = document.getElementById('orderForm');
+  orderForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const data = Object.fromEntries(new FormData(orderForm).entries());
+    if(FORM_ENDPOINT){
+      try{
+        await fetch(FORM_ENDPOINT, {
+          method:'POST',
+          headers:{'Content-Type':'application/json'},
+          body: JSON.stringify(data)
+        });
+      }catch(err){ console.error('Błąd wysyłki formularza', err); }
+    }
+    document.getElementById('formDefault').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  });
+
+  // ---------- Social proof popup ----------
+  const proofData = [
+    {name:"Aleksandra K.", city:"Warszawy", color:"Pudrowy róż", hex:"#E8C4C9", time:"3 minuty temu"},
+    {name:"Michał W.", city:"Krakowa", color:"Czarny", hex:"#1B1B1B", time:"7 minut temu"},
+    {name:"Natalia P.", city:"Wrocławia", color:"Seledynowy", hex:"#B9CBAE", time:"5 minut temu"},
+    {name:"Joanna L.", city:"Poznania", color:"Camel", hex:"#C9A678", time:"12 minut temu"},
+    {name:"Karolina S.", city:"Gdańska", color:"Biały", hex:"#F0EDE6", time:"2 minuty temu"},
+    {name:"Magdalena T.", city:"Łodzi", color:"Błękitny", hex:"#AFC9D6", time:"9 minut temu"}
+  ];
+  let proofIndex = 0;
+  const proofToast = document.getElementById('proofToast');
+  const proofText = document.getElementById('proofText');
+  const proofDot = document.getElementById('proofDot');
+
+  function showProof(){
+    const p = proofData[proofIndex % proofData.length];
+    proofIndex++;
+    proofDot.style.background = p.hex;
+    proofText.innerHTML = '<b>'+p.name+'</b> z '+p.city+' właśnie zamówiła kolor <b>'+p.color+'</b> — '+p.time;
+    proofToast.classList.add('show');
+    setTimeout(() => proofToast.classList.remove('show'), 6000);
+  }
+  setTimeout(showProof, 4000);
+  setInterval(showProof, 16000);
+
+  // ---------- Scroll reveal ----------
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => { if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {threshold:0.12});
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
